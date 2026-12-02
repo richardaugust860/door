@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">door</string>
+    <!-- TODO konten statis; ganti dengan data dinamis bila panel perlu menampilkan kamar lain -->
+    <string name="hotel_name">Aqualora Suites</string>
+    <string name="room_number">101</string>
+    <string name="status_label">Status</string>
+    <string name="services_label">Services</string>
+    <string name="avatar_initial">A</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ? satu tema gelap untuk semua mode; values-night/themes.xml dihapus karena layar kiosk selalu gelap -->
+    <style name="Theme.Door" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">@color/door_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
